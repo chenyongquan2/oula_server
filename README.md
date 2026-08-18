@@ -1,4 +1,6 @@
-A server framework library with refactor model.
+
+
+A server framework library with reactor model.
 
 sub modules info:
     test
